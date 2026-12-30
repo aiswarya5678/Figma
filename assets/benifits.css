@@ -1,0 +1,757 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #24202a;
+    background: white;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    height: 100px;
+    padding: 0 7.5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+}
+
+/* LOGO */
+
+.logo {
+    font-size: 30px;
+    color: #111;
+    font-weight: 400;
+}
+
+.logo b {
+    font-weight: 300;
+}
+
+/* NAV LINKS */
+
+/* NAVBAR */
+
+.main-header {
+    width: 100%;
+    height: 80px;
+    padding: 0 7.8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    box-sizing: border-box;
+}
+
+/* LOGO */
+
+.brand-name {
+    font-size: 27px;
+    font-weight: 400;
+    color: #111;
+}
+
+.brand-name b {
+    font-weight: 700;
+}
+
+/* NAVIGATION LINKS */
+
+.header-links {
+    display: flex;
+    align-items: center;
+    gap: 42px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header-links li a {
+    text-decoration: none !important;
+    color: #111 !important;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* REMOVE HAMBURGER */
+
+.navbar-toggler,
+.menu-icon {
+    display: none !important;
+}
+
+/* Navigation hover effect */
+
+.header-links li a {
+    color: #111;
+    text-decoration: none;
+}
+
+.header-links li a:hover {
+    color: #8500a8 !important;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .main-header {
+        height: auto;
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header-links li a {
+        font-size: 15px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 270px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 9%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #fff0e7;
+    border-radius: 8px;
+    height: 190px;
+}
+
+.hero-image img {
+    height: 210px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.hero-content h1 {
+    font-size: 25px;
+    line-height: 1.35;
+    font-weight: 600;
+}
+
+.hero-content h1 span {
+    color: #72008f;
+}
+
+.hero-content p {
+    color: #777;
+    font-size: 11px;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+.hero-features {
+    display: flex;
+    gap: 15px;
+}
+
+.feature-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+    background: white;
+}
+
+.feature-box i {
+    color: #8500a5;
+    font-size: 17px;
+}
+
+.feature-box h4 {
+    font-size: 10px;
+    margin-bottom: 5px;
+}
+
+.feature-box small {
+    font-size: 9px;
+    color: #888;
+}
+
+
+/* PURPLE BANNER */
+
+.purple-banner {
+    height: 175px;
+    background: linear-gradient(110deg, #63008d, #9700bc);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    position: relative;
+}
+
+.banner-content {
+    color: white;
+    z-index: 2;
+}
+
+.banner-content h2 {
+    font-size: 22px;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+.banner-content button {
+    background: white;
+    color: #550071;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 20px;
+    margin-top: 18px;
+    font-size: 10px;
+}
+
+.banner-content button:hover {
+    background: #eee0f4;
+}
+
+.washing-image {
+    height: 230px;
+    position: absolute;
+    right: 13%;
+    bottom: -20px;
+    z-index: 3;
+}
+
+.washing-image img {
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+
+/* BENEFITS */
+
+.benefits {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.section-heading span {
+    color: #8500a5;
+    font-size: 11px;
+}
+
+.section-heading h2 {
+    font-size: 22px;
+    margin: 8px 0 30px;
+}
+
+.benefits-card {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 25px;
+    text-align: left;
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 5px 30px rgba(0,0,0,0.12);
+}
+
+.benefit-item i {
+    font-size: 20px;
+    color: #8300a0;
+    margin-bottom: 12px;
+}
+
+.benefit-item p {
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.button-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.button-item button {
+    background: #47005c;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 11px 25px;
+    font-size: 11px;
+    box-shadow: 0 3px 12px #c8b0d0;
+}
+
+.button-item button:hover {
+    background: #8500a5;
+}
+
+
+/* TESTIMONIALS */
+
+.testimonials {
+    padding: 65px 7%;
+    background: #efd2fa;
+}
+
+.testimonial-heading {
+    margin-bottom: 30px;
+}
+
+.testimonial-heading span {
+    color: #690080;
+    font-size: 11px;
+}
+
+.testimonial-heading h2 {
+    font-size: 23px;
+    margin-top: 8px;
+}
+
+.testimonial-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.testimonial-card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    min-height: 170px;
+}
+
+.testimonial-card h4 {
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.testimonial-card p {
+    font-size: 10px;
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.customer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.customer img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.customer h5 {
+    font-size: 10px;
+}
+
+.customer small {
+    color: #888;
+    font-size: 9px;
+}
+
+
+/* FAQ SECTION */
+
+.faq-section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 8%;
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.faq-heading span {
+    color: #7b008f;
+    font-size: 11px;
+}
+
+.faq-heading h2 {
+    font-size: 20px;
+    line-height: 1.5;
+    margin: 12px 0;
+}
+
+.faq-heading p {
+    color: #777;
+    font-size: 11px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.faq-item {
+    border-bottom: 1px solid #eee;
+}
+
+.faq-question {
+    width: 100%;
+    border: none;
+    background: white;
+    padding: 17px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 600;
+    color: #333;
+}
+
+.faq-question i {
+    color: #74008d;
+    font-size: 11px;
+}
+
+.faq-answer {
+    display: none;
+    font-size: 11px;
+    color: #777;
+    line-height: 1.8;
+    padding: 0 0 15px;
+}
+
+.faq-item.active .faq-answer {
+    display: block;
+}
+
+.faq-image {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    height: 240px;
+    /* background: #fff0c7; */
+    border-radius: 130px 130px 0 0;
+    overflow: hidden;
+}
+
+.faq-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #191919;
+    color: white;
+    text-align: center;
+    padding: 50px 20px 25px;
+}
+
+footer h3 {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+}
+
+.footer-links a:hover {
+    color: #d7a4ed;
+}
+
+footer > p {
+    max-width: 550px;
+    margin: auto;
+    font-size: 9px;
+    line-height: 1.8;
+    color: #aaa;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.footer-social a {
+    color: white;
+    font-size: 12px;
+}
+
+.footer-social a:hover {
+    color: #d7a4ed;
+}
+
+.copyright {
+    font-size: 9px;
+    color: #888;
+}
+
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .menu-icon {
+        display: block;
+        cursor: pointer;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        padding: 25px;
+        background: white;
+        flex-direction: column;
+        align-items: center;
+        z-index: 10;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .hero {
+        padding: 25px 5%;
+        gap: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 20px;
+    }
+
+    .hero-features {
+        flex-wrap: wrap;
+    }
+
+    .purple-banner {
+        padding: 0 5%;
+    }
+
+    .washing-image {
+        right: 3%;
+        height: 190px;
+    }
+
+    .banner-content h2 {
+        font-size: 18px;
+    }
+
+    .testimonial-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .faq-section {
+        padding: 45px 5%;
+        gap: 25px;
+    }
+
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 500px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 30px 7%;
+        gap: 25px;
+    }
+
+    .hero-image {
+        height: 180px;
+    }
+
+    .hero-image img {
+        height: 190px;
+    }
+
+    .hero-content h1 {
+        font-size: 23px;
+    }
+
+    .purple-banner {
+        height: 160px;
+        padding: 0 6%;
+    }
+
+    .banner-content h2 {
+        font-size: 15px;
+    }
+
+    .banner-content button {
+        padding: 8px 15px;
+    }
+
+    .washing-image {
+        height: 135px;
+        right: 1%;
+        bottom: -5px;
+    }
+
+    .benefits {
+        padding: 45px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 19px;
+    }
+
+    .benefits-card {
+        padding: 25px 18px;
+        gap: 30px 10px;
+    }
+
+    .benefit-item p {
+        font-size: 9px;
+    }
+
+    .benefit-item i {
+        font-size: 17px;
+    }
+
+    .button-item button {
+        padding: 9px 14px;
+        font-size: 9px;
+    }
+
+    .testimonials {
+        padding: 45px 6%;
+    }
+
+    .testimonial-container {
+        grid-template-columns: 1fr;
+    }
+
+    .faq-section {
+        grid-template-columns: 1fr;
+        padding: 45px 7%;
+    }
+
+    .faq-image {
+        width: 75%;
+        margin: auto;
+        height: 220px;
+    }
+
+    footer {
+        padding: 40px 15px 20px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+}
+
+
+/* RESPONSIVE NAVBAR */
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 25px;
+    cursor: pointer;
+    color: black;
+}
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        min-height: 75px;
+        padding: 12px 5%;
+        position: relative;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .navbar nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding: 10px 0;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .navbar nav.active {
+        display: flex;
+    }
+
+    .navbar nav a {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 13px;
+        font-size: 15px;
+    }
+}
